@@ -25,6 +25,7 @@ Botões que permitem a alteração
 
 ### Os demais itens da tela são exibidos nessa mesma forma, todos contendo um meio de variar a exibição conforme o Visibility.
 
+### Para exibir os itens na parte de baixo da tela (os de pesquisa e de voltar para casa) foi usado o persistentFooterButtons, que quando clicados mostram as categorias(botões que ao clicar mostram os produtos da respectiva categoria) ou o TextField(que vai exibir os produtos conforme o nome).
 
 ***
 
