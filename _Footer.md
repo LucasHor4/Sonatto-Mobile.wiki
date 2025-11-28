@@ -1,0 +1,1 @@
+# © 2025 NEXORE. Todos os direitos reservados
