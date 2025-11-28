@@ -11,7 +11,7 @@
 
 ### Após isso é mostrado dentro de uma lista por meio de Silvers os itens da tela, no caso os Silvers são blocos de renderização que altamente customizáveis. Alguns deles levam algum tempo para carregar, tempo de menos de 1 segundo ou mais que varia devido as imagens serem da internet e também considerando o tempo de construção dos produtos.
 
-<img width="1518" height="876" alt="image" src="https://github.com/user-attachments/assets/034246ad-316d-42ea-aa6f-49a954850021" />
+<img width="1114" height="693" alt="image" src="https://github.com/user-attachments/assets/8f3cb4ff-eb20-4c4c-94b0-26f1a5edab40" />
 
 
 ### Aqui por exemplo é usado um item Silver, no caso um SliverToBoxAdapter (que permite que widgets sejam criados dentro do CustomScrollView, que é um widget que permite criar listas "escrolaveis" customizadas), que é responsável por exibir certos produtos sejam eles filtrados por nome ou categoria (acionados por entradas de texto e botões também mostrados abaixo).
